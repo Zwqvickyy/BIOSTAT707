@@ -10,10 +10,7 @@ The full run takes about 7 minutes on my laptop.
 
 ## Checkpoint 3
 
-Run the following command from the project directory:
-```
-pixi run --locked checkpoint3
-```
+Run the following command from the project directory: pixi run --locked checkpoint3
 
 The runtime was 98.8 seconds on my laptop.
 
