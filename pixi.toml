@@ -17,6 +17,7 @@ checkpoint1 = "python checkpoint1.py"
 
 [feature.cp2.tasks]
 checkpoint2 = { cmd = "python checkpoint2.py", default-environment = "cp2" }
+checkpoint3 = { cmd = "python checkpoint3.py", default-environment = "cp2" }
 
 [feature.cp2.dependencies]
 python = "3.12.*"
@@ -28,6 +29,7 @@ scipy = ">=1.18.1,<2"
 joblib = ">=1.6.0,<2"
 reportlab = ">=5.0.1,<6"
 pypdf = ">=6.21.2,<7"
+statsmodels = ">=0.14,<1"
 
 [environments]
 cp2 = { features = ["cp2"], no-default-feature = true }

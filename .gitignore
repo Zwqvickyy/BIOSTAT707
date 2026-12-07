@@ -1,0 +1,18 @@
+# Local environments and Python/editor caches.
+.pixi/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+
+# Original data stay local; never remove or rewrite them.
+/data/*
+!/data/checkpoint3_artifacts/
+
+# Checkpoint 2 intermediate artifacts are reproducible. Preserve the report.
+/output/cp2/
+/output/cp2_final_model.joblib
+/output/cp2_oof_predictions.csv
+/output/cp3/
+!/output/checkpoint2.pdf
+!/output/checkpoint3.pdf
